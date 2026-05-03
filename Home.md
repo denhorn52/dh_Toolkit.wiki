@@ -1,2 +1,3 @@
 Welcome to the dh_Toolkit wiki!
-2025-06-18. Planning major revisions to directory structure, and to some class property names.
+
+Proceed to the **["dh_Toolkit documentation".](https://denhorn52.github.io/dh_Toolkit)**
